@@ -6,3 +6,4 @@ Welcome to the sugar-pack wiki!
 
 # Commands
 - [Pack](./Command:-Pack)
+- [Publish](./Command:-Publish)
