@@ -7,4 +7,4 @@ This file is located at:
 - **Windows**: `%APPDATA%\SugarPack\pack.yaml`
 
 ### Notice
-This file will be created the first time the [pack command](../Command:-Pack) is run if it doesn't exist.
+This file will be created the first time the [pack command](./Command:-Pack) is run if it doesn't exist.
