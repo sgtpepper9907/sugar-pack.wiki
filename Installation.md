@@ -22,6 +22,3 @@ You could also find the composer's global installation path by running `composer
 
 ## Configuration 
 Please see the [configuration page](./Configuration).
-
-### Important: 
-Windows users **must** configure the default output directory since it is not compatible with UNIX based systems ones, which this tool defaults to.
